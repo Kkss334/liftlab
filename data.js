@@ -16,7 +16,7 @@ const PRODUCTS = [
     badge: 'ХІТ',
     category: 'Спортпіт',
     goals: ['Маса', 'Рельєф'],
-    image: 'assets/images/whey-protein.jpg',
+    image: 'images/whey-protein.jpg',
     description:
       'Ультрафільтрований концентрат сироваткового білка з високим вмістом BCAA (5,6 г на порцію) та мінімальною кількістю цукру. Швидко засвоюється після тренування та ідеально розмішується без грудочок.',
     specsTitle: 'Харчова цінність (БЖВ)',
@@ -43,7 +43,7 @@ const PRODUCTS = [
     badge: 'ТОП',
     category: 'Спортпіт',
     goals: ['Сила', 'Маса'],
-    image: 'assets/images/creatine.jpg',
+    image: 'images/creatine.jpg',
     description:
       'Мікронізований креатин моногідрат ступеня очищення 200 mesh для максимальної розчинності та біодоступності. Збільшує вибухову силу, робочу вагу у базових вправах та прискорює відновлення АТФ.',
     specsTitle: 'Склад та харчова цінність',
@@ -69,7 +69,7 @@ const PRODUCTS = [
     badge: null,
     category: 'Спортпіт',
     goals: ['Сила'],
-    image: 'assets/images/preworkout.jpg',
+    image: 'images/preworkout.jpg',
     description:
       'Концентрований передтренувальний комплекс для граничного фокусу, потужного пампінгу та витривалості на важких підходах без різкого енергетичного спаду після залу.',
     specsTitle: 'Активна матриця на порцію (10 г)',
@@ -96,7 +96,7 @@ const PRODUCTS = [
     badge: null,
     category: 'Інвентар',
     goals: ['Сила', 'Маса'],
-    image: 'assets/images/lifting-straps.jpg',
+    image: 'images/lifting-straps.jpg',
     description:
       'Надійні бавовняні лямки для станової тяги, тяги штанги у нахилі та підтягувань з додатковою вагою. М’яка неопренова вставка захищає зап’ястя від натирання при максимальних навантаженнях.',
     specsTitle: 'Технічні характеристики',
@@ -122,7 +122,7 @@ const PRODUCTS = [
     badge: null,
     category: 'Інвентар',
     goals: ['Сила'],
-    image: 'assets/images/leather-belt.jpg',
+    image: 'images/leather-belt.jpg',
     description:
       'Професійний силовий пояс із багатошарової натуральної шкіри товщиною 10 мм. Жорстко фіксує поперек та створює надійний внутрішньочеревний тиск під час присідань і станової тяги.',
     specsTitle: 'Технічні характеристики',
@@ -148,7 +148,7 @@ const PRODUCTS = [
     badge: null,
     category: 'Інвентар',
     goals: ['Маса', 'Рельєф', 'Сила'],
-    image: 'assets/images/shaker.jpg',
+    image: 'images/shaker.jpg',
     description:
       'Герметичний спортивний шейкер об’ємом 700 мл із пружинним вінчиком з нержавіючої сталі. Не протікає у спортивній сумці, легко миється та не вбирає сторонні запахи.',
     specsTitle: 'Технічні характеристики',
@@ -172,7 +172,7 @@ const FEATURED_BUNDLE = {
   oldPrice: 2200,
   category: 'Готовий набір',
   goals: ['Маса', 'Сила'],
-  image: 'assets/images/whey-protein.jpg',
+  image: 'images/whey-protein.jpg',
   itemsIncluded: [
     'Whey Protein Concentrate 80% (1 000 г)',
     'Creatine Monohydrate Micronized (300 г)',
