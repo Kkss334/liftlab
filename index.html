@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIFTLAB — Спортивне харчування та силовий інвентар | Львів</title>
+  <meta name="description" content="LIFTLAB у Львові — сертифіковане спортивне харчування та професійний силовий інвентар. Твоє паливо для прогресу." />
+
+  <!-- Google Fonts: Montserrat (700, 800) & Inter (400, 500, 600) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="LIFTLAB Головна">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="4" height="12" rx="1.5" fill="#B8F528"/>
+            <rect x="22" y="8" width="4" height="12" rx="1.5" fill="#B8F528"/>
+            <rect x="7" y="5" width="3.5" height="18" rx="1.5" fill="#F4F6F9"/>
+            <rect x="17.5" y="5" width="3.5" height="18" rx="1.5" fill="#F4F6F9"/>
+            <rect x="10.5" y="12" width="7" height="4" rx="1" fill="#B8F528"/>
+          </svg>
+        </span>
+        <span class="logo-text">LIFT<span class="logo-accent">LAB</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Головна навігація">
+        <a href="#hero" class="nav-link active" data-section="hero">Головна</a>
+        <a href="#catalog" class="nav-link" data-section="catalog">Каталог</a>
+        <a href="#bundles" class="nav-link" data-section="bundles">Готові набори</a>
+        <a href="#reviews" class="nav-link" data-section="reviews">Відгуки</a>
+        <a href="#delivery" class="nav-link" data-section="delivery">Доставка і оплата</a>
+        <a href="#contacts" class="nav-link" data-section="contacts">Контакти</a>
+      </nav>
+
+      <!-- Header Actions: Search & Cart -->
+      <div class="header-actions">
+        <div class="search-box" role="search">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="header-search"
+            class="search-input"
+            placeholder="Пошук товарів..."
+            aria-label="Пошук по товарах"
+          />
+          <button type="button" id="search-clear" class="search-clear" aria-label="Очистити пошук" hidden>&times;</button>
+        </div>
+
+        <button type="button" id="cart-toggle-btn" class="cart-btn" aria-label="Відкрити кошик" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-btn-label">Кошик</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" id="burger-btn" class="burger-btn" aria-label="Відкрити меню" aria-controls="mobile-menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <div class="mobile-search-box" role="search">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="mobile-search" class="search-input" placeholder="Пошук по товарах..." aria-label="Пошук по товарах (мобільний)" />
+        </div>
+        <nav class="mobile-nav" aria-label="Мобільна навігація">
+          <a href="#hero" class="mobile-nav-link" data-section="hero">Головна</a>
+          <a href="#catalog" class="mobile-nav-link" data-section="catalog">Каталог</a>
+          <a href="#bundles" class="mobile-nav-link" data-section="bundles">Готові набори</a>
+          <a href="#reviews" class="mobile-nav-link" data-section="reviews">Відгуки</a>
+          <a href="#delivery" class="mobile-nav-link" data-section="delivery">Доставка і оплата</a>
+          <a href="#contacts" class="mobile-nav-link" data-section="contacts">Контакти</a>
+        </nav>
+        <div class="mobile-menu-meta">
+          <span>Самовивіз: м. Львів, вул. Наукова, 43</span>
+          <a href="tel:+380674201890">+38 (067) 420-18-90</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg">
+        <img src="assets/images/hero-gym.jpg" alt="Атмосфера тренувального залу LIFTLAB" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text-col">
+          <div class="hero-pill">
+            <span class="pulse-dot"></span>
+            Львів • В наявності сьогодні
+          </div>
+          <h1 class="hero-title">
+            Твоє <span class="text-lime">паливо</span> для прогресу
+          </h1>
+          <p class="hero-subtitle">
+            Сертифіковане спортивне харчування та силовий інвентар з підбором під твою ціль
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#catalog" id="hero-choose-supps" class="btn btn-primary btn-lg">
+              Обрати спортпіт
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" id="hero-goal-trigger" class="btn btn-outline btn-lg" aria-expanded="false" aria-controls="hero-quick-goals">
+              Підібрати під ціль
+            </button>
+          </div>
+
+          <!-- Quick goal filter selector triggered/available directly in Hero -->
+          <div class="hero-quick-goals" id="hero-quick-goals">
+            <span class="quick-goals-label">Швидкий фільтр:</span>
+            <div class="quick-goals-pills">
+              <button type="button" class="goal-chip hero-goal-btn" data-goal="Маса">Маса</button>
+              <button type="button" class="goal-chip hero-goal-btn" data-goal="Рельєф">Рельєф</button>
+              <button type="button" class="goal-chip hero-goal-btn" data-goal="Сила">Сила</button>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Оригінальні сертифікати</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">1–2 год</span>
+              <span class="stat-label">Самовивіз у Львові</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">5.0 ★</span>
+              <span class="stat-label">Рейтинг атлетів</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CATALOG SECTION ==================== -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Каталог LIFTLAB</span>
+            <h2 class="section-title">Спорядження та харчування</h2>
+          </div>
+          <p class="section-desc">
+            Натисніть на будь-яку картку товару, щоб переглянути таблицю БЖВ або технічні характеристики та обрати смак чи розмір.
+          </p>
+        </div>
+
+        <!-- Filters Toolbar -->
+        <div class="catalog-toolbar">
+          <div class="filter-group" role="group" aria-label="Фільтр за категорією">
+            <span class="filter-label">Категорія:</span>
+            <div class="filter-tabs" id="category-filters">
+              <button type="button" class="filter-tab active" data-category="Усі">Усі</button>
+              <button type="button" class="filter-tab" data-category="Спортпіт">Спортпіт</button>
+              <button type="button" class="filter-tab" data-category="Інвентар">Інвентар</button>
+            </div>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Підбір за ціллю">
+            <span class="filter-label">Твоя ціль:</span>
+            <div class="filter-tabs" id="goal-filters">
+              <button type="button" class="goal-chip active" data-goal="Усі">Усі цілі</button>
+              <button type="button" class="goal-chip" data-goal="Маса">Маса</button>
+              <button type="button" class="goal-chip" data-goal="Рельєф">Рельєф</button>
+              <button type="button" class="goal-chip" data-goal="Сила">Сила</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active search indicator -->
+        <div class="search-status-bar" id="search-status-bar" hidden>
+          <span>Результати пошуку за запитом: <strong id="search-query-text"></strong></span>
+          <button type="button" id="reset-all-filters" class="btn-link">Скинути фільтри</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-grid" aria-live="polite">
+          <!-- Rendered dynamically by js/app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="catalog-empty" hidden>
+          <p>За вашим запитом товарів не знайдено.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-outline">Показати всі товари</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BUNDLES & PRICE LIST SECTION ==================== -->
+    <section class="section bundles-section" id="bundles">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Максимальна вигода</span>
+            <h2 class="section-title">Готові набори та Прайс-лист</h2>
+          </div>
+          <p class="section-desc">
+            Перевірена комбінація добавок та екіпірування за спеціальною ціною набору або швидкий добір з прайсу.
+          </p>
+        </div>
+
+        <div class="bundles-layout">
+          <!-- Featured Bundle Card -->
+          <article class="bundle-featured-card">
+            <div class="bundle-badge-row">
+              <span class="badge badge-accent">ХІТ ПРОДАЖІВ</span>
+              <span class="badge badge-lime">Економія 210 грн</span>
+            </div>
+
+            <div class="bundle-header">
+              <h3 class="bundle-title">Набір «База для маси»</h3>
+              <p class="bundle-subtitle">Ідеальний старт для росту м’язової маси та силових показників</p>
+            </div>
+
+            <div class="bundle-visual">
+              <img src="assets/images/whey-protein.jpg" alt="Whey Protein 1 кг" class="bundle-img bundle-img-main" />
+              <img src="assets/images/creatine.jpg" alt="Creatine 300 г" class="bundle-img bundle-img-sub" />
+              <img src="assets/images/shaker.jpg" alt="Шейкер 700 мл" class="bundle-img bundle-img-sub" />
+            </div>
+
+            <ul class="bundle-checklist">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B8F528" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Whey Protein Concentrate 80%</strong> (1 000 г, Шоколад)</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B8F528" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Creatine Monohydrate Micronized</strong> (300 г, Без смаку)</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B8F528" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Шейкер спортивний</strong> з металевою кулькою (700 мл)</span>
+              </li>
+            </ul>
+
+            <div class="bundle-footer">
+              <div class="bundle-pricing">
+                <span class="price-old">2 200 грн</span>
+                <span class="price-current">1 990 <small>грн</small></span>
+              </div>
+              <button type="button" id="add-bundle-btn" class="btn btn-primary btn-lg bundle-cta">
+                Додати набір у 1 клік
+              </button>
+            </div>
+          </article>
+
+          <!-- Compact Price List Table -->
+          <div class="pricelist-card">
+            <div class="pricelist-header">
+              <div>
+                <h3 class="pricelist-title">Актуальний прайс-лист LIFTLAB</h3>
+                <p class="pricelist-sub">Усі позиції сертифіковані та доступні до замовлення у Львові</p>
+              </div>
+              <span class="pricelist-currency">Ціни в UAH (грн)</span>
+            </div>
+
+            <div class="table-responsive">
+              <table class="pricelist-table">
+                <thead>
+                  <tr>
+                    <th>Позиція</th>
+                    <th>Фасування / Параметр</th>
+                    <th>Ціль</th>
+                    <th class="text-right">Ціна</th>
+                    <th class="text-right">Дія</th>
+                  </tr>
+                </thead>
+                <tbody id="pricelist-tbody">
+                  <!-- Rendered dynamically by js/app.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REVIEWS SECTION ==================== -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Досвід атлетів</span>
+            <h2 class="section-title">Відгуки клієнтів</h2>
+          </div>
+          <button type="button" id="toggle-review-form-btn" class="btn btn-primary" aria-expanded="false" aria-controls="review-form-panel">
+            + Залишити відгук
+          </button>
+        </div>
+
+        <!-- Expandable Leave a Review Form -->
+        <div class="review-form-panel" id="review-form-panel" hidden>
+          <form id="review-form" class="review-form" novalidate>
+            <div class="form-grid-3">
+              <div class="form-field">
+                <label for="rev-author">Ім’я та вік *</label>
+                <input type="text" id="rev-author" placeholder="Наприклад: Андрій, 24 роки" required />
+              </div>
+              <div class="form-field">
+                <label for="rev-product">Товар або набір</label>
+                <select id="rev-product">
+                  <option value="Набір «База для маси»">Набір «База для маси»</option>
+                  <option value="Whey Protein Concentrate 80%">Whey Protein Concentrate 80%</option>
+                  <option value="Creatine Monohydrate Micronized">Creatine Monohydrate Micronized</option>
+                  <option value="Pre-Workout Energy Complex">Pre-Workout Energy Complex</option>
+                  <option value="Тягові лямки Pro">Тягові лямки Pro</option>
+                  <option value="Атлетичний пояс шкіряний (10 мм)">Атлетичний пояс шкіряний (10 мм)</option>
+                  <option value="Шейкер спортивний (700 мл)">Шейкер спортивний (700 мл)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="rev-rating">Оцінка</label>
+                <select id="rev-rating">
+                  <option value="5">5.0 ★ — Відмінно</option>
+                  <option value="4">4.0 ★ — Добре</option>
+                  <option value="3">3.0 ★ — Нормально</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="rev-text">Ваш відгук *</label>
+              <textarea id="rev-text" rows="3" placeholder="Поділіться враженнями від якості, смаку або доставки..." required></textarea>
+            </div>
+            <div class="review-form-actions">
+              <button type="submit" class="btn btn-primary">Опублікувати відгук</button>
+              <button type="button" id="cancel-review-btn" class="btn btn-ghost">Скасувати</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Rendered dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DELIVERY & PAYMENT SECTION ==================== -->
+    <section class="section delivery-section" id="delivery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Швидко та зручно</span>
+            <h2 class="section-title">Доставка і оплата</h2>
+          </div>
+          <p class="section-desc">
+            Відправляємо замовлення в день оформлення або готуємо до видачі у нашій точці у Львові протягом 30 хвилин.
+          </p>
+        </div>
+
+        <div class="delivery-grid">
+          <article class="info-card">
+            <div class="info-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8F528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Самовивіз у Львові</h3>
+            <p>Забирайте замовлення безкоштовно з шоуруму на <strong>вул. Науковій, 43</strong>. Можна приміряти атлетичний пояс і обрати смак на місці.</p>
+            <span class="info-meta">Щодня 09:00 – 21:00 • Безкоштовно</span>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8F528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3>Нова Пошта по Україні</h3>
+            <p>Швидка доставка у відділення або поштомат за 1–2 дні. Замовлення, підтверджені до 17:00, відправляємо того ж дня.</p>
+            <span class="info-meta">Безкоштовно від 2 000 грн</span>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8F528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                <line x1="1" y1="10" x2="23" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Зручна оплата</h3>
+            <p>Оплата онлайн карткою Visa/Mastercard, Apple Pay, Google Pay, переказ на IBAN або накладений платіж при отриманні.</p>
+            <span class="info-meta">Без прихованих комісій</span>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B8F528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <h3>Гарантія якості</h3>
+            <p>Усе спортивне харчування має сертифікати ISO 22000 та HACCP, а силовий інвентар — 12 місяців офіційної гарантії на шви та фурнітуру.</p>
+            <span class="info-meta">Перевірена рецептура</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACTS & PICKUP SECTION ==================== -->
+    <section class="section contacts-section" id="contacts">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Шоурум та підтримка</span>
+            <h2 class="section-title">Контакти та точка самовивозу</h2>
+          </div>
+          <p class="section-desc">
+            Завітай до нас у Львові або напиши у месенджер — підкажемо точне дозування та підберемо розмір екіпірування.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <!-- Left column: Address info + Lviv Map -->
+          <div class="contacts-info-col">
+            <div class="contact-details-card">
+              <div class="contact-item">
+                <span class="contact-label">Адреса самовивозу</span>
+                <strong class="contact-value">м. Львів, вул. Наукова, 43</strong>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Графік роботи</span>
+                <strong class="contact-value">Пн–Нд: 09:00 – 21:00</strong>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Телефон</span>
+                <a href="tel:+380674201890" class="contact-value contact-link">+38 (067) 420-18-90</a>
+              </div>
+
+              <div class="social-buttons">
+                <a href="https://t.me/liftlab_lviv" target="_blank" rel="noopener noreferrer" class="btn btn-social btn-telegram">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.36-.49.99-.75 3.88-1.69 6.47-2.8 7.77-3.35 3.7-1.54 4.47-1.81 4.97-1.82.11 0 .36.03.52.16.13.11.17.26.19.37.02.11.04.35.02.53z"/>
+                  </svg>
+                  Telegram
+                </a>
+                <a href="https://instagram.com/liftlab.lviv" target="_blank" rel="noopener noreferrer" class="btn btn-social btn-instagram">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  Instagram
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Lviv Map -->
+            <div class="map-card">
+              <div class="map-frame-wrap">
+                <iframe
+                  title="Карта точки самовивозу LIFTLAB у Львові"
+                  class="lviv-map-iframe"
+                  loading="lazy"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=23.9860%2C49.7985%2C24.0080%2C49.8085&amp;layer=mapnik&amp;marker=49.8035%2C23.9970"
+                ></iframe>
+                <div class="map-pin-badge">
+                  <span class="pin-dot"></span>
+                  <strong>LIFTLAB Львів</strong> • вул. Наукова, 43
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column: Consultation Form -->
+          <div class="consultation-card">
+            <span class="badge badge-lime">Безкоштовний підбір</span>
+            <h3 class="consult-title">Потрібна консультація під твою ціль?</h3>
+            <p class="consult-desc">
+              Залиш контакти та опиши свою ціль (набір маси, сушка чи силовий цикл) — наш спеціаліст складе оптимальну схему добавок і інвентаря.
+            </p>
+
+            <form id="consultation-form" class="consultation-form" novalidate>
+              <div class="form-field">
+                <label for="consult-name">Ім’я *</label>
+                <input type="text" id="consult-name" placeholder="Як до вас звертатися?" required />
+              </div>
+
+              <div class="form-field">
+                <label for="consult-contact">Телефон або Telegram *</label>
+                <input type="text" id="consult-contact" placeholder="+38 (0__) ___-__-__ або @username" required />
+              </div>
+
+              <div class="form-field">
+                <label for="consult-comment">Коментар / Ціль тренувань</label>
+                <textarea id="consult-comment" rows="4" placeholder="Наприклад: хочу набрати 4 кг сухої маси, тренуюсь 3 рази на тиждень..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Надіслати заявку
+              </button>
+
+              <div class="form-feedback" id="consult-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo">
+            <span class="logo-text">LIFT<span class="logo-accent">LAB</span></span>
+          </a>
+          <p class="footer-slogan">Твоє паливо для прогресу. Сертифіковане спортивне харчування та силовий інвентар у Львові.</p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Розділи</h4>
+          <ul>
+            <li><a href="#hero">Головна</a></li>
+            <li><a href="#catalog">Каталог</a></li>
+            <li><a href="#bundles">Готові набори</a></li>
+            <li><a href="#reviews">Відгуки</a></li>
+            <li><a href="#delivery">Доставка і оплата</a></li>
+            <li><a href="#contacts">Контакти</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Контакти (Львів)</h4>
+          <ul>
+            <li>м. Львів, вул. Наукова, 43</li>
+            <li>Пн–Нд: 09:00 – 21:00</li>
+            <li><a href="tel:+380674201890">+38 (067) 420-18-90</a></li>
+            <li><a href="mailto:hello@liftlab.ua">hello@liftlab.ua</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 LIFTLAB Lviv. Усі права захищено.</span>
+        <span class="student-credit">Виконав студент Кечма Максим, група 42 ПЗ • 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Закрити вікно">&times;</button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CART DRAWER ==================== -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" hidden>
+    <div class="cart-drawer-header">
+      <h2 id="cart-drawer-title">Ваш кошик</h2>
+      <button type="button" class="drawer-close" id="cart-close-btn" aria-label="Закрити кошик">&times;</button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-items-container">
+      <!-- Populated dynamically by js/app.js -->
+    </div>
+
+    <div class="cart-drawer-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Разом до сплати:</span>
+        <strong class="cart-total-price" id="cart-total-price">0 грн</strong>
+      </div>
+
+      <form id="checkout-form" class="checkout-form" novalidate>
+        <h3 class="checkout-title">Швидке замовлення</h3>
+        <div class="form-field">
+          <label for="order-name">Ім’я *</label>
+          <input type="text" id="order-name" placeholder="Ваше ім’я" required />
+        </div>
+        <div class="form-field">
+          <label for="order-phone">Телефон *</label>
+          <input type="tel" id="order-phone" placeholder="+38 (0__) ___-__-__" required />
+        </div>
+        <div class="form-field">
+          <span class="field-label-text">Спосіб отримання:</span>
+          <div class="delivery-radio-group">
+            <label class="radio-pill">
+              <input type="radio" name="deliveryMethod" value="Нова Пошта" checked />
+              <span>Нова Пошта</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="deliveryMethod" value="Самовивіз у Львові" />
+              <span>Самовивіз у Львові</span>
+            </label>
+          </div>
+        </div>
+        <div class="form-field" id="novaposhta-branch-field">
+          <label for="order-branch">Місто та відділення Нової Пошти</label>
+          <input type="text" id="order-branch" placeholder="Наприклад: Львів, Відділення №12" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-order-btn">
+          Підтвердити замовлення
+        </button>
+      </form>
+
+      <div class="order-confirmation" id="order-confirmation" hidden>
+        <div class="confirm-icon">✓</div>
+        <h3>Замовлення прийнято!</h3>
+        <p id="order-confirmation-details"></p>
+        <button type="button" id="continue-shopping-btn" class="btn btn-outline btn-block">Продовжити покупки</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast notification -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
